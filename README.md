@@ -7,6 +7,7 @@
 
 - [Changelog](https://changelog.com/)
 - [Codrops](https://tympanus.net/codrops/)
+- [DevAI Semanal](https://devaisemanal.com) — Weekly AI developer tools newsletter in Spanish (Claude Code, Cursor, Copilot, MCP). [Open source](https://github.com/Khavel/devai-newsletter).
 - [Front End Weekly](https://frontendweekly.co/)
 - [Frontend Focus](https://frontendfoc.us/)
 - [Frontend Front](https://frontendfront.com/)
